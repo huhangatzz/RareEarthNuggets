@@ -1,5 +1,5 @@
 # Uncomment the next line to define a global platform for your project
-IOS_DEPLOYMENT_TARGET = '13.0'.freeze
+IOS_DEPLOYMENT_TARGET = '15.0'.freeze
 
 platform :ios, IOS_DEPLOYMENT_TARGET
 
